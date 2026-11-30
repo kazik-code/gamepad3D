@@ -1,0 +1,48 @@
+# =========================
+# macOS / OS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# =========================
+# KiCad (7 / 8 / 9)
+# =========================
+.history/
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+*.bak
+*.000
+*.bck
+fp-info-cache
+*-save.kicad_pcb
+*-save.kicad_sch
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.xml
+*.net
+*.dsn
+*.ses
+
+# =========================
+# ESP-IDF / Firmware
+# =========================
+**/build/
+**/sdkconfig.old
+**/.cache/
+**/managed_components/
+*.bin
+*.elf
+*.map
+
+# =========================
+# IDE / Editors
+# =========================
+**/.vscode/
+*.swp
+*.swo
+*~
