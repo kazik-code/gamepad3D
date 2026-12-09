@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "530470210") (type "KiCad") (uri "C:/Users/kubaw/Desktop/gamepad/gamepad3D-main/hardware/models/530470210") (options "") (descr ""))
+	(lib (name "TPS63001DRCR") (type "KiCad") (uri "C:/Users/kubaw/Desktop/gamepad/gamepad3D-main/hardware/models/TPS63001DRCR") (options "") (descr ""))
+	(lib (name "SRP4020FA") (type "KiCad") (uri "C:/Users/kubaw/Desktop/gamepad/gamepad3D-main/hardware/models/LIB_SRP4020FA-2R2M") (options "") (descr ""))
+)

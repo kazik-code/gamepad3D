@@ -5,6 +5,233 @@
 	(uuid "60555ac5-c67b-423d-a184-fda0879f912d")
 	(paper "A4")
 	(lib_symbols
+		(symbol "530470210:530470210"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 4.1656 5.3086 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "530470210"
+				(at 4.8006 -1.0414 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "530470210:CONN02_530470210_MOL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/530470210_Molex.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "1.25mm Pitch, PicoBlade PCB Header, Single Row, Vertical, Through Hole, Tin Plating, Friction Lock, 2 Circuits, Tray, 2.30mm PC Tail Length"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/530470210_Molex.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DigiKey_Part_Number" "WM1731-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Molex"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MFR_NAME" "Molex"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "530470210"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/530470210/Molex/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "530470210_0_0"
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -5.08) (xy 12.7 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -5.08) (xy 12.7 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "RF_Module:ESP32-S3-WROOM-1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -868,6 +1095,12 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 171.45 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f34864a-52bb-437f-a914-8463b82d9c8e")
+	)
 	(no_connect
 		(at 156.21 97.79)
 		(uuid "2f9357b9-680d-4bec-85e4-c8f4438cdd6a")
@@ -885,28 +1118,32 @@
 		(uuid "6c5a4047-a5bc-46f6-8116-34e303b56a80")
 	)
 	(no_connect
-		(at 156.21 92.71)
-		(uuid "8a824e60-ccc9-4d75-af5d-ba9d881cce7e")
-	)
-	(no_connect
 		(at 156.21 80.01)
 		(uuid "a0e414b1-7b1d-4cd9-8a9e-eba4f4304320")
-	)
-	(no_connect
-		(at 156.21 87.63)
-		(uuid "a1e88e99-63ad-448d-8a73-412864153ab1")
-	)
-	(no_connect
-		(at 156.21 85.09)
-		(uuid "d69de879-0e74-4f9d-b82b-66ef3d9ebc35")
 	)
 	(no_connect
 		(at 156.21 77.47)
 		(uuid "e8288996-b045-4866-9328-4918a2596c28")
 	)
-	(no_connect
-		(at 156.21 90.17)
-		(uuid "fccaa5b9-906e-4c8b-beee-354af9dbcf3e")
+	(wire
+		(pts
+			(xy 149.86 86.36) (xy 149.86 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0011f2af-eca4-433b-8847-c9eb88224965")
+	)
+	(wire
+		(pts
+			(xy 138.43 81.28) (xy 151.13 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0527ffad-168a-476f-ac05-4168fbee0939")
 	)
 	(wire
 		(pts
@@ -920,13 +1157,23 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 87.63) (xy 186.69 87.63)
+			(xy 198.12 87.63) (xy 186.69 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0b24aec1-7267-4d20-9834-dd085194c9c1")
+	)
+	(wire
+		(pts
+			(xy 259.08 88.9) (xy 259.08 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10855d76-8086-44ea-837e-81edd9ad8a00")
 	)
 	(wire
 		(pts
@@ -937,6 +1184,16 @@
 			(type default)
 		)
 		(uuid "18c8e32b-e8a4-4cb3-8b08-552c69c21d10")
+	)
+	(wire
+		(pts
+			(xy 171.45 120.65) (xy 171.45 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1944d1ec-c1df-419a-a067-46379ab7f13f")
 	)
 	(wire
 		(pts
@@ -980,6 +1237,36 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 85.09) (xy 226.06 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "296e4d54-0c61-4144-9106-fbadf03a019f")
+	)
+	(wire
+		(pts
+			(xy 138.43 92.71) (xy 156.21 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "297d51a0-8834-4edf-8333-d6eb0165b0c4")
+	)
+	(wire
+		(pts
+			(xy 151.13 81.28) (xy 151.13 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a070798-d4d0-459c-88b3-69c7813ba93f")
+	)
+	(wire
+		(pts
 			(xy 190.5 59.69) (xy 190.5 74.93)
 		)
 		(stroke
@@ -1000,23 +1287,13 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 52.07) (xy 199.39 87.63)
+			(xy 198.12 52.07) (xy 198.12 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3b926b51-aea0-4569-83e6-7cae2c30c17b")
-	)
-	(wire
-		(pts
-			(xy 208.28 90.17) (xy 186.69 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d5f5306-23e8-440f-81e0-e63f3cc776dc")
 	)
 	(wire
 		(pts
@@ -1040,6 +1317,26 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 87.63) (xy 153.67 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41722331-f421-40ee-9bf3-f6cc417dfb71")
+	)
+	(wire
+		(pts
+			(xy 171.45 62.23) (xy 218.44 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "430d831e-354b-4a76-b598-18e20708b09a")
+	)
+	(wire
+		(pts
 			(xy 193.04 77.47) (xy 186.69 77.47)
 		)
 		(stroke
@@ -1060,16 +1357,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 96.52) (xy 208.28 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49bc9591-7ed1-4b06-a77a-4f8722c4d96e")
-	)
-	(wire
-		(pts
 			(xy 110.49 57.15) (xy 193.04 57.15)
 		)
 		(stroke
@@ -1077,6 +1364,16 @@
 			(type default)
 		)
 		(uuid "4d3c018c-b3b8-4047-a9c0-7e44582ad019")
+	)
+	(wire
+		(pts
+			(xy 149.86 97.79) (xy 138.43 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51b97364-e409-4e7f-a387-5dd1f8ac0473")
 	)
 	(wire
 		(pts
@@ -1100,6 +1397,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 88.9) (xy 259.08 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ca44a95-7cd8-464a-aaae-92ef900b49c1")
+	)
+	(wire
+		(pts
 			(xy 106.68 91.44) (xy 106.68 115.57)
 		)
 		(stroke
@@ -1107,6 +1414,16 @@
 			(type default)
 		)
 		(uuid "5e264fa3-aec9-448c-86d8-ffe5326d8676")
+	)
+	(wire
+		(pts
+			(xy 193.04 95.25) (xy 193.04 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f94b9ff-505d-4464-a00d-70204a49afc4")
 	)
 	(wire
 		(pts
@@ -1150,6 +1467,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 82.55) (xy 190.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eeb11ef-8796-4730-b0f3-e1978488ef14")
+	)
+	(wire
+		(pts
 			(xy 193.04 57.15) (xy 193.04 77.47)
 		)
 		(stroke
@@ -1157,6 +1484,16 @@
 			(type default)
 		)
 		(uuid "71dfe00c-4d4d-46fb-83c4-96b5679a7c43")
+	)
+	(wire
+		(pts
+			(xy 153.67 85.09) (xy 156.21 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77dd45b3-cca0-4022-a5c6-a574ab522b71")
 	)
 	(wire
 		(pts
@@ -1180,6 +1517,36 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 80.01) (xy 186.69 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80e2ba01-a5f1-46ad-83e1-ebb0ef49b0b9")
+	)
+	(wire
+		(pts
+			(xy 149.86 90.17) (xy 149.86 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "818eeab8-18d6-49f2-96d9-9f1eea91dac5")
+	)
+	(wire
+		(pts
+			(xy 218.44 105.41) (xy 226.06 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88c928e6-a7e6-4eb5-8e47-b8f214ab76a6")
+	)
+	(wire
+		(pts
 			(xy 111.76 96.52) (xy 111.76 110.49)
 		)
 		(stroke
@@ -1187,6 +1554,26 @@
 			(type default)
 		)
 		(uuid "8a7514a4-c1e4-485d-b4f1-27f6388c710f")
+	)
+	(wire
+		(pts
+			(xy 156.21 88.9) (xy 156.21 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bc7ca5a-4079-4405-9020-c7a0cab05862")
+	)
+	(wire
+		(pts
+			(xy 218.44 62.23) (xy 218.44 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91748ceb-8ad8-4c58-aa90-4895fc1fa9c1")
 	)
 	(wire
 		(pts
@@ -1230,6 +1617,26 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 86.36) (xy 149.86 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abd838a1-9240-4d86-a066-3061fc9f032f")
+	)
+	(wire
+		(pts
+			(xy 218.44 125.73) (xy 218.44 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad8f1a3c-7eb4-403e-8930-466ac51f9f9e")
+	)
+	(wire
+		(pts
 			(xy 106.68 115.57) (xy 156.21 115.57)
 		)
 		(stroke
@@ -1237,6 +1644,26 @@
 			(type default)
 		)
 		(uuid "b1d6d494-93da-46c0-a9c0-962a3fdb06dc")
+	)
+	(wire
+		(pts
+			(xy 151.13 88.9) (xy 156.21 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3c494ec-ce2d-4137-beae-ecb6912e77b7")
+	)
+	(wire
+		(pts
+			(xy 259.08 96.52) (xy 259.08 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b43f4888-b441-4e21-8564-6580f9e71018")
 	)
 	(wire
 		(pts
@@ -1250,6 +1677,26 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 95.25) (xy 193.04 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a014a8-c5cf-48e5-a8d5-6da9e1d96bb7")
+	)
+	(wire
+		(pts
+			(xy 190.5 100.33) (xy 226.06 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c04b7639-af49-4a7b-85ac-eb44fdc8e8cd")
+	)
+	(wire
+		(pts
 			(xy 147.32 102.87) (xy 156.21 102.87)
 		)
 		(stroke
@@ -1260,6 +1707,36 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 101.6) (xy 256.54 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1d7432e-954e-4e0f-a6f2-f7a2aa0d1b14")
+	)
+	(wire
+		(pts
+			(xy 149.86 90.17) (xy 156.21 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5976f6b-a10c-4459-a3ff-aa611b7e7d72")
+	)
+	(wire
+		(pts
+			(xy 149.86 87.63) (xy 153.67 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9315573-b467-4f02-bac1-ec6d71558be8")
+	)
+	(wire
+		(pts
 			(xy 114.3 80.01) (xy 114.3 59.69)
 		)
 		(stroke
@@ -1267,6 +1744,16 @@
 			(type default)
 		)
 		(uuid "df76b69f-f61a-4fc2-a898-5e68a86abee0")
+	)
+	(wire
+		(pts
+			(xy 186.69 90.17) (xy 226.06 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1325907-e026-46fd-88cf-c0db158945d8")
 	)
 	(wire
 		(pts
@@ -1287,6 +1774,16 @@
 			(type default)
 		)
 		(uuid "e5854140-e6f7-49e9-b295-32b85a3abafb")
+	)
+	(wire
+		(pts
+			(xy 190.5 82.55) (xy 190.5 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5971e22-52ce-446f-848e-ff491ea1caa6")
 	)
 	(wire
 		(pts
@@ -1330,23 +1827,180 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 96.52) (xy 208.28 90.17)
+			(xy 171.45 125.73) (xy 218.44 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f68ddca1-bdb7-4d74-a51a-d97d03544923")
+		(uuid "f42a109b-fe98-4703-be74-db2e21a3429e")
 	)
 	(wire
 		(pts
-			(xy 104.14 52.07) (xy 199.39 52.07)
+			(xy 104.14 52.07) (xy 198.12 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fce91193-361d-4c4d-99a5-9655ecab2713")
+	)
+	(symbol
+		(lib_id "530470210:530470210")
+		(at 259.08 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31c08cb8-bc08-4019-b470-9bc01eb10e97")
+		(property "Reference" "J3"
+			(at 273.05 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "530470210"
+			(at 273.05 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "530470210:CONN02_530470210_MOL"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/530470210_Molex.pdf"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "1.25mm Pitch, PicoBlade PCB Header, Single Row, Vertical, Through Hole, Tin Plating, Friction Lock, 2 Circuits, Tray, 2.30mm PC Tail Length"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/530470210_Molex.pdf"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DigiKey_Part_Number" "WM1731-ND"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Molex"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MFR_NAME" "Molex"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "530470210"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/530470210/Molex/view-part/"
+			(at 259.08 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "39012bee-0fb0-4421-895b-38b8f28d04d1")
+		)
+		(pin "1"
+			(uuid "ec15398b-6fc4-4c6e-9f8d-44e98539a233")
+		)
+		(instances
+			(project "gamepad"
+				(path "/60555ac5-c67b-423d-a184-fda0879f912d"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "RF_Module:ESP32-S3-WROOM-1")
@@ -1743,7 +2397,7 @@
 		)
 	)
 	(sheet
-		(at 213.36 93.98)
+		(at 226.06 82.55)
 		(size 30.48 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1759,7 +2413,7 @@
 		)
 		(uuid "cb7f75ac-e0c1-4d5d-908f-1fad26597d38")
 		(property "Sheetname" "power"
-			(at 213.36 93.2684 0)
+			(at 226.06 81.8384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1770,7 +2424,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 213.36 119.9646 0)
+			(at 226.06 108.5346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1781,8 +2435,68 @@
 			)
 		)
 		(pin "CH_STAT" input
-			(at 213.36 96.52 180)
+			(at 226.06 90.17 180)
 			(uuid "876e8b9d-9417-4d9e-a975-f8bca8202e97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B+" input
+			(at 256.54 88.9 0)
+			(uuid "8d8825a3-9433-43fd-a0aa-fe29b2ce29d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "B-" input
+			(at 256.54 101.6 0)
+			(uuid "7e25112f-c052-438c-8160-eaa3af9a56dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D+" input
+			(at 226.06 100.33 180)
+			(uuid "71edaabf-cc7b-427d-8557-d7fd1cb3939b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D-" input
+			(at 226.06 95.25 180)
+			(uuid "93ecd656-a835-4e3a-8398-35cc86fb85d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT +" input
+			(at 226.06 85.09 180)
+			(uuid "f7884194-9840-4e24-a663-22c68ecdb42f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OUT -" input
+			(at 226.06 105.41 180)
+			(uuid "ebd64836-02b3-4272-92fc-90f5f77f81d3")
 			(effects
 				(font
 					(size 1.27 1.27)
