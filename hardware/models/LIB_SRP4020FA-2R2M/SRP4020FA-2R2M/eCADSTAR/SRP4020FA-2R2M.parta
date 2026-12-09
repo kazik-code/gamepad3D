@@ -1,0 +1,68 @@
+(Japanese_coding: sjis)
+(function "ECS_1360264"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2022-03-10-12:59:36)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "SRP4020FA-2R2M")
+)
+
+
+(pinAssign "ECS_1360264"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2022-03-10-12:59:36)
+    (utime 2023-03-07-16:10:32)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_1360264")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "SRP4020FA-2R2M")
+)
+
+
+(part "SRP4020FA-2R2M"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2022-03-10-12:59:36)
+    (utime 2023-03-07-16:10:32)
+    (packageRef "SRP4020FA-2R2M")
+    (pinAssignRef "ECS_1360264")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "NO")
+    (property "refDesPrefix" "L")
+    (property "description" "Fixed Inductors 2.2uH 20% 8A")
+    (property "Manufacturer_Name" "Bourns")
+    (property "Manufacturer_Part_Number" "SRP4020FA-2R2M")
+    (property "Mouser_Part_Number" "652-SRP4020FA-2R2M")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/SRP4020FA-2R2M?qs=MLItCLRbWswKB3debRJXpA%3D%3D")
+    (property "Arrow_Part_Number" "SRP4020FA-2R2M")
+    (property "Arrow_Price/Stock" "https://www.arrow.com/en/products/srp4020fa-2r2m/bourns.html?utm_currency=USD&region=nac")
+    (property "Datasheet_Link" "https://www.bourns.com/docs/Product-Datasheets/SRP4020FA.pdf")
+    (property "compAreaTopHeight" 2.1)
+)
+
+

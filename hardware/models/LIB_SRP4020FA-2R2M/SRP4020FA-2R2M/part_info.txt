@@ -1,0 +1,9 @@
+Manufacturer=Bourns
+PartNumber=SRP4020FA-2R2M
+PartCategory=Inductor
+PackageCategory=Other
+PinCount=2
+Version=1.2
+Released=2022-03-10 12:59:36
+Downloaded=2026-12-07 16:12:32
+3D=Y
