@@ -6,7 +6,7 @@
     (property "Value" "SRP4020FA-2R2M" (at 16.51 3.81 0)
       (effects (font (size 1.27 1.27)) (justify left top))
     )
-    (property "Footprint" "SRP4020FA2R2M" (at 16.51 -96.19 0)
+    (property "Footprint" "SRP4020FA:SRP4020FA2R2M" (at 16.51 -96.19 0)
       (effects (font (size 1.27 1.27)) (justify left top) hide)
     )
     (property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/SRP4020FA.pdf" (at 16.51 -196.19 0)

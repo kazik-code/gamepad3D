@@ -1579,7 +1579,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "SRP4020FA2R2M"
+			(property "Footprint" "SRP4020FA:SRP4020FA2R2M"
 				(at 16.51 -96.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5520,7 +5520,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SRP4020FA2R2M"
+		(property "Footprint" "SRP4020FA:SRP4020FA2R2M"
 			(at 287.96 78.74 0)
 			(hide yes)
 			(show_name no)
