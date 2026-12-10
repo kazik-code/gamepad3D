@@ -158,7 +158,7 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
@@ -684,7 +684,7 @@
         "uuid": "60555ac5-c67b-423d-a184-fda0879f912d"
       }
     ],
-    "used_designators": "#PWR1-8,#PWR10-13,C1-6,C10,C12-16,D1-18,J1,JOYSTICK1-2,R1,R5-6,R9-12,SW1-16,U1-2",
+    "used_designators": "#PWR1-8,#PWR10-14,C1-6,C10,C12-16,D1-18,J1,JOYSTICK1-2,R1,R5-6,R9-12,SW1-16,U1-2",
     "variants": []
   },
   "sheets": [

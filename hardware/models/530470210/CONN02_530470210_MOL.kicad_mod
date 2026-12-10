@@ -23,4 +23,9 @@
   (fp_arc (start 0.0 0.0) (end 0.381 0.0) (angle -180.0) (layer F.Fab) (width 0.508))
   (fp_arc (start 2.5146 0.0) (end 2.1336 0.0) (angle -180.0) (layer B.SilkS) (width 0.508))
   (fp_arc (start 2.5146 0.0) (end 2.8956 0.0) (angle -180.0) (layer B.SilkS) (width 0.508))
+  (model "${KIPRJMOD}/../models/530470210/530470210.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
 )

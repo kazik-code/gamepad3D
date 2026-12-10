@@ -1640,7 +1640,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "TPS63001DRCR:VREG_V62_16624-01YE"
+			(property "Footprint" "Package_SON:Texas_S-PWSON-N10_ThermalVias"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4882,7 +4882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS63001DRCR:VREG_V62_16624-01YE"
+		(property "Footprint" "Package_SON:Texas_S-PWSON-N10_ThermalVias"
 			(at 218.44 74.93 0)
 			(hide yes)
 			(show_name no)

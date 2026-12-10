@@ -4,4 +4,5 @@
 	(lib (name "530470210") (type "KiCad") (uri "${KIPRJMOD}/../models/530470210/530470210.kicad_sym") (options "") (descr ""))
 	(lib (name "LIB_SRP4020FA-2R2M") (type "KiCad") (uri "${KIPRJMOD}/../models/LIB_SRP4020FA-2R2M/SRP4020FA-2R2M/KiCad/SRP4020FA-2R2M.kicad_sym") (options "") (descr ""))
 	(lib (name "gamepad_sym") (type "KiCad") (uri "${KIPRJMOD}/gamepad_lib.pretty/gamepad_sym.kicad_sym") (options "") (descr ""))
+	(lib (name "19-237_R6GHBHC-A01_2T") (type "KiCad") (uri "${KIPRJMOD}/../models/19-237_R6GHBHC-A01_2T/19-237_R6GHBHC-A01_2T.kicad_sym") (options "") (descr ""))
 )

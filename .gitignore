@@ -27,6 +27,7 @@ _autosave-*
 *.net
 *.dsn
 *.ses
+*.rpt
 
 # =========================
 # ESP-IDF / Firmware
