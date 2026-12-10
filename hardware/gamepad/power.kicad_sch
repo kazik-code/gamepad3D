@@ -1065,183 +1065,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2575,7 +2398,7 @@
 		(uuid "0a118e4a-b1ca-4ef5-b319-baee08e69ff7")
 	)
 	(junction
-		(at 243.84 59.69)
+		(at 242.57 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f22b882-1c61-4760-9799-9b6f2fa484cc")
@@ -2615,6 +2438,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33fb3c6d-587f-44e3-bb93-c75b60617bff")
+	)
+	(junction
+		(at 184.15 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "358b755d-fa54-41ab-bfa2-90a2d781dd9a")
 	)
 	(junction
 		(at 236.22 90.17)
@@ -2671,7 +2500,7 @@
 		(uuid "a1475454-8765-4c42-b405-43845406cce4")
 	)
 	(junction
-		(at 243.84 116.84)
+		(at 242.57 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a615b205-2339-4fc1-ac0b-fcd0d02da5e6")
@@ -2862,7 +2691,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 67.31) (xy 200.66 67.31)
+			(xy 179.07 67.31) (xy 184.15 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2952,6 +2781,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 60.96) (xy 184.15 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2928d50a-edc6-4a4c-bc77-620cfd345fff")
+	)
+	(wire
+		(pts
 			(xy 200.66 82.55) (xy 200.66 116.84)
 		)
 		(stroke
@@ -2989,6 +2828,16 @@
 			(type default)
 		)
 		(uuid "315fa3ed-503b-41fa-8021-e2b41a597b98")
+	)
+	(wire
+		(pts
+			(xy 184.15 67.31) (xy 200.66 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3223bd4d-fe76-4cec-a4a4-4d6b90329781")
 	)
 	(wire
 		(pts
@@ -3042,7 +2891,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 78.74) (xy 243.84 116.84)
+			(xy 242.57 83.82) (xy 242.57 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3322,6 +3171,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 38.1) (xy 189.23 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7926dab0-6c43-4e99-97e6-0283a645503c")
+	)
+	(wire
+		(pts
 			(xy 54.61 97.79) (xy 54.61 115.57)
 		)
 		(stroke
@@ -3339,6 +3198,16 @@
 			(type default)
 		)
 		(uuid "7cff894c-498a-47ad-a72d-0e75531bb2c3")
+	)
+	(wire
+		(pts
+			(xy 184.15 38.1) (xy 189.23 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e2d1879-d26e-4cc3-984c-c0e79ed30544")
 	)
 	(wire
 		(pts
@@ -3612,7 +3481,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 59.69) (xy 243.84 71.12)
+			(xy 242.57 59.69) (xy 242.57 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3882,6 +3751,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 53.34) (xy 184.15 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f97d4423-970c-44ef-be63-40b5dc41bb2a")
+	)
+	(wire
+		(pts
 			(xy 170.18 90.17) (xy 170.18 116.84)
 		)
 		(stroke
@@ -4070,6 +3949,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 121.92 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1876c30c-7f3e-4b08-9708-7fd1d4303bbf")
+		(property "Reference" "C14"
+			(at 125.73 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 125.73 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 122.8852 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 121.92 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1b3e55a-3529-4c09-8272-7eeeebb4008e")
+		)
+		(pin "2"
+			(uuid "d1e97578-91ff-42c5-ba7e-746ce12fa42d")
+		)
+		(instances
+			(project "gamepad"
+				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 27.94 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -4233,8 +4194,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 243.84 74.93 0)
+		(lib_id "power:GND")
+		(at 189.23 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4242,31 +4203,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1c40a385-8830-48e5-829b-340b49b707f1")
-		(property "Reference" "C10"
-			(at 236.474 72.898 0)
+		(fields_autoplaced yes)
+		(uuid "2f100a43-7b24-4408-b959-db0150034ab8")
+		(property "Reference" "#PWR013"
+			(at 189.23 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10u"
-			(at 236.474 77.216 0)
+		(property "Value" "GND"
+			(at 189.23 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.8"
-			(at 244.8052 78.74 0)
+		(property "Footprint" ""
+			(at 189.23 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4277,7 +4238,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 74.93 0)
+			(at 189.23 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4287,8 +4248,8 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 243.84 74.93 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 189.23 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,17 +4258,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "b7a7672f-21c7-42be-91c1-6e324487929b")
 		)
 		(pin "1"
-			(uuid "56a51ba1-f6b4-4eda-8197-a342c9388562")
+			(uuid "be7d6908-488b-470a-8e53-c85423f694bb")
 		)
 		(instances
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
-					(reference "C10")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -4472,6 +4430,87 @@
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 184.15 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "414b109f-086e-4937-ae32-e74f8d9a2ca5")
+		(property "Reference" "C13"
+			(at 180.086 51.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 179.832 53.594 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "C_0805_2012Metric"
+			(at 185.1152 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 184.15 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "574fbaec-e005-4147-8a87-32cd44b1670e")
+		)
+		(pin "2"
+			(uuid "6df2a1e0-9934-4f7e-aec9-0a4ca2855e93")
+		)
+		(instances
+			(project "gamepad"
+				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -5064,6 +5103,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 68.58 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89dbe1a3-ddda-4dbb-b228-e10b88e9b3b4")
+		(property "Reference" "C15"
+			(at 72.39 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 72.39 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 69.5452 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 68.58 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1959d3c-6eb7-4ddd-be65-33c440a62f32")
+		)
+		(pin "2"
+			(uuid "5d40844a-c02f-4e69-95b9-f0b938e99d44")
+		)
+		(instances
+			(project "gamepad"
+				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 116.84 120.65 0)
 		(unit 1)
@@ -5142,8 +5263,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 121.92 101.6 0)
+		(lib_id "Device:C")
+		(at 242.57 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5151,9 +5272,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8d60cdf5-f731-4e32-91fe-2add4a1bf8da")
-		(property "Reference" "C6"
-			(at 124.714 96.774 0)
+		(uuid "90b61f42-605f-4e44-936b-5c29dc179943")
+		(property "Reference" "C16"
+			(at 236.22 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5163,8 +5284,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
-			(at 126.238 104.14 0)
+		(property "Value" "22u"
+			(at 235.204 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5174,8 +5295,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.8"
-			(at 122.8852 105.41 0)
+		(property "Footprint" "C_0805_2012Metric"
+			(at 243.5352 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5186,7 +5307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 101.6 0)
+			(at 242.57 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5196,8 +5317,8 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 121.92 101.6 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 242.57 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5206,17 +5327,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "2a034f48-99b6-4dc3-8169-3e66da29d0ed")
 		)
 		(pin "1"
-			(uuid "31fd8c99-1d88-4e0a-aecc-735dae5e04e5")
+			(uuid "2e528738-faed-46f9-8a98-06b7a6bab439")
+		)
+		(pin "2"
+			(uuid "315ed62a-a41a-44a6-bf33-736876fb7e73")
 		)
 		(instances
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
-					(reference "C6")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -5732,7 +5853,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "15k"
 			(at 110.49 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5786,88 +5907,6 @@
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
 					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 68.58 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e69663e6-4185-4bb4-9edb-e1115ecdc582")
-		(property "Reference" "C5"
-			(at 72.39 84.2009 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7u"
-			(at 72.39 86.7409 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.8"
-			(at 69.5452 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 68.58 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38c01f50-6009-4571-8a9d-0372cdbdfbc6")
-		)
-		(pin "2"
-			(uuid "3ab54d78-2d36-44a8-92cc-7c5e333c11eb")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/cb7f75ac-e0c1-4d5d-908f-1fad26597d38"
-					(reference "C5")
 					(unit 1)
 				)
 			)
