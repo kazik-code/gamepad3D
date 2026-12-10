@@ -160,193 +160,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:1N4148WS"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "1N4148WS"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SOD-323"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SOD?323*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "1N4148WS_0_1"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "1N4148WS_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -1092,10 +905,10 @@
 		)
 	)
 	(junction
-		(at 96.52 63.5)
+		(at 119.38 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0125f7da-5003-49df-a576-6df5439efc66")
+		(uuid "08eba3e4-7306-40b7-8e7f-81a32dd702de")
 	)
 	(junction
 		(at 204.47 31.75)
@@ -1104,22 +917,10 @@
 		(uuid "0c6dfe49-02d0-4dd1-b709-b5c9031041ac")
 	)
 	(junction
-		(at 96.52 80.01)
+		(at 149.86 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0db1f367-891a-4ef4-9339-15b4d34c29e4")
-	)
-	(junction
-		(at 74.93 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "12d23178-7a69-49ef-b628-5d2e4c0cbfc1")
-	)
-	(junction
-		(at 121.92 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "147766ab-c29c-459c-ad41-f87f1de05014")
+		(uuid "0e629e49-0d24-4c7a-9810-2713d98b1a24")
 	)
 	(junction
 		(at 233.68 46.99)
@@ -1146,10 +947,16 @@
 		(uuid "1959937b-f266-46b3-9aa2-b7f69bc7e2bb")
 	)
 	(junction
-		(at 74.93 52.07)
+		(at 119.38 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "373dcacf-5a48-4eb9-9f7a-859e890d5a1c")
+		(uuid "1e5a35ea-4b4d-4d3e-aff0-8f204c2a24ff")
+	)
+	(junction
+		(at 55.88 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26c9b006-1153-4eac-9e00-45cd5ea4e692")
 	)
 	(junction
 		(at 185.42 39.37)
@@ -1158,16 +965,16 @@
 		(uuid "3c305c6b-2c7d-4b25-a424-4089d1f1a72e")
 	)
 	(junction
-		(at 100.33 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4e1c172e-c817-441b-a439-20b3c9de4d6d")
-	)
-	(junction
 		(at 233.68 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51936f95-d30e-4a76-9e0a-00d2329f559e")
+	)
+	(junction
+		(at 55.88 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "539e2313-b1af-4632-8490-03d22fe49523")
 	)
 	(junction
 		(at 176.53 91.44)
@@ -1176,52 +983,46 @@
 		(uuid "595d1a4e-2e1b-45bc-83a5-701cdb373d76")
 	)
 	(junction
-		(at 69.85 80.01)
+		(at 88.9 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "62728a92-7d67-4db8-97ab-f84ebf8bf412")
+		(uuid "5b2a8d81-53aa-4215-a9ab-507d4ad1ea03")
 	)
 	(junction
-		(at 147.32 63.5)
+		(at 55.88 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6db6c51f-acce-4241-8f0f-a05d0eaccf8c")
+		(uuid "633486bb-d688-4ef4-8455-89c68434370c")
 	)
 	(junction
-		(at 73.66 36.83)
+		(at 88.9 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "78261bc1-c3db-4569-b715-f603a24b99ca")
+		(uuid "785fc048-f2bd-42fb-a909-1cc884a5871d")
 	)
 	(junction
-		(at 46.99 85.09)
+		(at 149.86 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "859bdbde-5056-4027-83e5-541464c0be1e")
+		(uuid "935a890e-ebde-4b51-8924-710a36788f9e")
 	)
 	(junction
-		(at 69.85 48.26)
+		(at 88.9 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8cb74f7c-fd57-46b4-9bca-df9d558a5020")
+		(uuid "9a36615a-1c54-417b-a595-bf30144e277b")
 	)
 	(junction
-		(at 147.32 48.26)
+		(at 88.9 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a34bb0a0-0959-419f-b62e-7530c8dd5088")
+		(uuid "a55858b8-d42a-4abb-9ed8-6f033d6f2f63")
 	)
 	(junction
-		(at 121.92 80.01)
+		(at 119.38 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a4459f9f-b317-40e1-bf46-e66e5f85ff68")
-	)
-	(junction
-		(at 74.93 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b237169a-3399-4639-8447-f81779aedccd")
+		(uuid "b0f12c16-5b1b-45dd-b7cc-1030670dc1b6")
 	)
 	(junction
 		(at 176.53 46.99)
@@ -1230,16 +1031,10 @@
 		(uuid "b4ef8916-a236-4799-8c44-af6161e1341d")
 	)
 	(junction
-		(at 46.99 36.83)
+		(at 149.86 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bb28f878-ca80-4425-b9f7-1b06c8fa65bc")
-	)
-	(junction
-		(at 69.85 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be767db3-6db4-4302-a6fe-60159ad71e8b")
+		(uuid "b9d524ab-0eee-43aa-b0a1-da9a667bc403")
 	)
 	(junction
 		(at 233.68 91.44)
@@ -1248,128 +1043,36 @@
 		(uuid "bfb09010-34d5-45bc-bfb8-cac0e7e5f92b")
 	)
 	(junction
-		(at 46.99 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c16708bb-3e87-4c83-9c06-5b4a38c43ac7")
-	)
-	(junction
 		(at 223.52 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4e966cf-7e5a-4533-af4e-041bce7e6061")
 	)
 	(junction
-		(at 147.32 80.01)
+		(at 119.38 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ce37da09-dac0-4433-8f5f-c71fdefe5cd0")
-	)
-	(junction
-		(at 121.92 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce3868cd-2718-466a-98ec-61b18893d40b")
-	)
-	(junction
-		(at 100.33 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d904cd96-5022-4398-aea6-ec1a47d7edbf")
-	)
-	(junction
-		(at 46.99 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dfd334af-3ba9-40cf-8cee-f1e21f5456e1")
-	)
-	(junction
-		(at 100.33 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e39119da-90b6-4855-bdc5-fa14eea22ef1")
-	)
-	(junction
-		(at 100.33 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "efcf60b9-9a5f-4094-843d-b30bd383cc8c")
-	)
-	(junction
-		(at 96.52 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fbbc8610-003a-4293-81c6-61da26d6c168")
+		(uuid "f8d5d17a-f751-4658-8812-55f8bc2f3570")
 	)
 	(wire
 		(pts
-			(xy 46.99 80.01) (xy 46.99 85.09)
+			(xy 88.9 87.63) (xy 119.38 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0172b200-cef7-4a7d-ba7f-5bda9e249460")
+		(uuid "1436bc78-9919-4d10-97de-53d3a4911c7e")
 	)
 	(wire
 		(pts
-			(xy 107.95 33.02) (xy 111.76 33.02)
+			(xy 119.38 50.8) (xy 119.38 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "02b68aea-48e1-4480-b2be-8068abc39bd0")
-	)
-	(wire
-		(pts
-			(xy 107.95 80.01) (xy 111.76 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05ba1893-6779-4a76-8d37-b3e54e02e25a")
-	)
-	(wire
-		(pts
-			(xy 134.62 80.01) (xy 137.16 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06a650b8-22c1-443a-816b-853c9d26a29c")
-	)
-	(wire
-		(pts
-			(xy 127 33.02) (xy 127 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a5f9e61-8867-46ef-8696-8011e8b69802")
-	)
-	(wire
-		(pts
-			(xy 127 52.07) (xy 100.33 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b0a6e7d-57f6-4b2c-b74a-8b81377d62da")
-	)
-	(wire
-		(pts
-			(xy 121.92 33.02) (xy 121.92 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bc1ab8b-bf69-4338-8dfb-76318cac444a")
+		(uuid "17bbe5c0-dac9-407b-ac10-a633b8e0fa42")
 	)
 	(wire
 		(pts
@@ -1383,33 +1086,33 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 63.5) (xy 59.69 63.5)
+			(xy 149.86 87.63) (xy 149.86 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "24b323de-5bb8-4d8e-b26a-165545349d1b")
+		(uuid "1fb36367-6c2d-4f9b-8723-0bcb01608b49")
 	)
 	(wire
 		(pts
-			(xy 74.93 67.31) (xy 100.33 67.31)
+			(xy 119.38 35.56) (xy 119.38 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "285ca979-31c3-4d95-98ec-ad6ebeab4d9f")
+		(uuid "26058d3b-1fe6-4d53-a382-12619e064d16")
 	)
 	(wire
 		(pts
-			(xy 74.93 80.01) (xy 74.93 85.09)
+			(xy 119.38 87.63) (xy 149.86 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2941b802-1e7d-4856-845b-ad7d23b32125")
+		(uuid "28f71b76-d50c-4d84-a12b-ba85044120be")
 	)
 	(wire
 		(pts
@@ -1423,13 +1126,13 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 52.07) (xy 74.93 52.07)
+			(xy 134.62 66.04) (xy 139.7 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2cf1eec9-baff-4bac-91e1-9ee4187996be")
+		(uuid "2b4195d4-0b4e-488d-bef7-5b2c54c5d3c6")
 	)
 	(wire
 		(pts
@@ -1443,53 +1146,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 80.01) (xy 127 85.09)
+			(xy 73.66 66.04) (xy 78.74 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2eae6124-e46f-4dc9-ae5e-0492a4613a51")
-	)
-	(wire
-		(pts
-			(xy 147.32 80.01) (xy 147.32 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "330811c2-0929-458b-a627-7855b4da0cac")
-	)
-	(wire
-		(pts
-			(xy 100.33 33.02) (xy 100.33 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33e289c8-46bf-46ac-a25a-5b1c809a109c")
-	)
-	(wire
-		(pts
-			(xy 96.52 80.01) (xy 96.52 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a1bcbe2-66d1-422b-97c0-29f350d4b65c")
-	)
-	(wire
-		(pts
-			(xy 82.55 48.26) (xy 86.36 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b2903d4-1de9-48a4-9e96-d07cc74b21ea")
+		(uuid "36ffd87b-8344-4f91-b601-f88139c70def")
 	)
 	(wire
 		(pts
@@ -1510,6 +1173,26 @@
 			(type default)
 		)
 		(uuid "3cf1e243-2438-4bac-9624-e2fb29eb6768")
+	)
+	(wire
+		(pts
+			(xy 119.38 66.04) (xy 119.38 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f085784-7673-4ed2-b29b-d95e17090b0d")
+	)
+	(wire
+		(pts
+			(xy 39.37 66.04) (xy 45.72 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40776ee2-df2e-44e1-850c-60fad66aae90")
 	)
 	(wire
 		(pts
@@ -1543,6 +1226,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 66.04) (xy 149.86 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45de7c5c-18ac-4943-9684-20c7f7deb844")
+	)
+	(wire
+		(pts
 			(xy 204.47 27.94) (xy 204.47 31.75)
 		)
 		(stroke
@@ -1563,83 +1256,43 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 80.01) (xy 59.69 80.01)
+			(xy 88.9 87.63) (xy 88.9 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4d5388be-c1cb-4b3c-9875-2e294e674074")
+		(uuid "4c0acdd9-095b-4c97-92db-09a1c55fbed1")
 	)
 	(wire
 		(pts
-			(xy 46.99 85.09) (xy 31.75 85.09)
+			(xy 55.88 82.55) (xy 55.88 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "562a979c-91a0-4685-b0a7-de3bc7e2187e")
+		(uuid "594e93ab-3a44-4d76-aaf6-c4bf06662f50")
 	)
 	(wire
 		(pts
-			(xy 100.33 36.83) (xy 127 36.83)
+			(xy 39.37 82.55) (xy 45.72 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "56374a37-5f3c-4f3d-9f3f-86598a2cd3fb")
+		(uuid "5f528440-489f-4e9c-8b7a-997620848cae")
 	)
 	(wire
 		(pts
-			(xy 69.85 63.5) (xy 69.85 80.01)
+			(xy 55.88 50.8) (xy 55.88 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5b407e51-d3d7-4cc3-8a26-cfe4e8f07485")
-	)
-	(wire
-		(pts
-			(xy 134.62 63.5) (xy 137.16 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bc4e3f9-4553-4e01-a59b-35c01ad71e22")
-	)
-	(wire
-		(pts
-			(xy 46.99 67.31) (xy 31.75 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c519e9b-7f3f-44b8-a89e-25bbdd0e75e3")
-	)
-	(wire
-		(pts
-			(xy 82.55 80.01) (xy 86.36 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60640fbb-8bfa-4dc8-9f99-3e9280b4a64b")
-	)
-	(wire
-		(pts
-			(xy 69.85 48.26) (xy 69.85 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "618bdf27-fa62-4d87-9b0e-afa821872a1a")
+		(uuid "60689f91-baaa-4b16-8b19-0f52ffe059f0")
 	)
 	(wire
 		(pts
@@ -1653,33 +1306,23 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 80.01) (xy 100.33 85.09)
+			(xy 41.91 35.56) (xy 45.72 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "63a3b61e-8596-4ec4-8984-66350ebd1b5f")
+		(uuid "63bc93a2-f53c-4877-bbc6-836ae128d1de")
 	)
 	(wire
 		(pts
-			(xy 127 67.31) (xy 100.33 67.31)
+			(xy 76.2 35.56) (xy 78.74 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6dbea856-60e9-47f8-b18a-e1f76c2c9539")
-	)
-	(wire
-		(pts
-			(xy 46.99 33.02) (xy 46.99 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e3e5bf1-482f-481f-90e0-d7857fb46a73")
+		(uuid "67ce18aa-7ad8-4428-8b61-ae363e1be013")
 	)
 	(wire
 		(pts
@@ -1713,16 +1356,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 33.02) (xy 96.52 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77aab7be-0189-4a99-bea2-f85a399e3ac3")
-	)
-	(wire
-		(pts
 			(xy 223.52 31.75) (xy 204.47 31.75)
 		)
 		(stroke
@@ -1733,13 +1366,33 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 48.26) (xy 121.92 63.5)
+			(xy 74.93 50.8) (xy 78.74 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7f587c8e-0a38-4020-8d33-50660d8b35e9")
+		(uuid "7a524187-1d77-43eb-b4ea-514fd272d1c4")
+	)
+	(wire
+		(pts
+			(xy 104.14 82.55) (xy 109.22 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c892b8e-8f8d-491d-bbcb-31ba1c86cc86")
+	)
+	(wire
+		(pts
+			(xy 104.14 66.04) (xy 109.22 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d6c789a-f36d-47ee-8a1c-12dd26910889")
 	)
 	(wire
 		(pts
@@ -1753,73 +1406,43 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 63.5) (xy 96.52 80.01)
+			(xy 137.16 35.56) (xy 139.7 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "80c5bbb4-ab55-4035-87a4-4ef9deff4e20")
+		(uuid "7fa64541-eb0b-49f3-831e-887edd4464ca")
 	)
 	(wire
 		(pts
-			(xy 127 63.5) (xy 127 67.31)
+			(xy 135.89 50.8) (xy 139.7 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "846ea109-6b73-4715-a7ab-29f645f26f2e")
+		(uuid "849594f9-2d88-4135-b731-9756e637e547")
 	)
 	(wire
 		(pts
-			(xy 46.99 48.26) (xy 46.99 52.07)
+			(xy 105.41 50.8) (xy 109.22 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "849f0562-2943-4259-8451-310db21b5b05")
+		(uuid "88322f70-40f0-4faf-93ad-129aa4e35f95")
 	)
 	(wire
 		(pts
-			(xy 127 48.26) (xy 127 52.07)
+			(xy 55.88 87.63) (xy 88.9 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "84ec794c-1484-4e83-a218-ea73f5f9000c")
-	)
-	(wire
-		(pts
-			(xy 121.92 80.01) (xy 121.92 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85827d9e-2a11-471b-ae97-52675a10d6f7")
-	)
-	(wire
-		(pts
-			(xy 147.32 48.26) (xy 147.32 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89a6307e-8405-496c-a70e-3ecf54b1816a")
-	)
-	(wire
-		(pts
-			(xy 74.93 33.02) (xy 73.66 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90edd6df-8ac2-484f-996a-f79dfd00575c")
+		(uuid "91c51e3d-cd75-4f0b-b782-8a9080d8fbe4")
 	)
 	(wire
 		(pts
@@ -1843,13 +1466,53 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 85.09) (xy 74.93 85.09)
+			(xy 55.88 35.56) (xy 55.88 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "96fd92e3-5ce1-4a99-9670-34f6f9512253")
+		(uuid "95e8be47-ad93-431c-b952-28c7f5f5d036")
+	)
+	(wire
+		(pts
+			(xy 149.86 50.8) (xy 149.86 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "997805bd-b8ca-4f35-a36a-e6aa6df4900a")
+	)
+	(wire
+		(pts
+			(xy 149.86 35.56) (xy 149.86 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf1faa0-bc1d-4867-849b-0f9614b30fb4")
+	)
+	(wire
+		(pts
+			(xy 55.88 66.04) (xy 55.88 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a29bcb34-7047-4ba3-a697-b1b376d12f60")
+	)
+	(wire
+		(pts
+			(xy 40.64 50.8) (xy 45.72 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a461ee07-39c1-4924-a2c2-68903e3545bb")
 	)
 	(wire
 		(pts
@@ -1860,16 +1523,6 @@
 			(type default)
 		)
 		(uuid "a49176a0-1d90-4444-8202-2aefab944c24")
-	)
-	(wire
-		(pts
-			(xy 74.93 85.09) (xy 46.99 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8030446-6157-46e6-b56d-3cbe468527fb")
 	)
 	(wire
 		(pts
@@ -1893,63 +1546,23 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 67.31) (xy 46.99 67.31)
+			(xy 88.9 87.63) (xy 88.9 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad10dc7a-fab8-4e47-8736-110df9ad46c8")
+		(uuid "af4562fb-b6d0-4529-a71f-10f294c6db20")
 	)
 	(wire
 		(pts
-			(xy 73.66 33.02) (xy 73.66 36.83)
+			(xy 88.9 35.56) (xy 88.9 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad7ba0fd-30d6-4d56-a61c-12d642928e9d")
-	)
-	(wire
-		(pts
-			(xy 74.93 48.26) (xy 74.93 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b0cb00b2-4ad6-4948-add3-72e483bd0f1a")
-	)
-	(wire
-		(pts
-			(xy 69.85 33.02) (xy 69.85 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b26dabcc-022d-4038-8973-ffb2159a0514")
-	)
-	(wire
-		(pts
-			(xy 82.55 63.5) (xy 86.36 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b349387e-9124-40df-a404-f2cb0108db11")
-	)
-	(wire
-		(pts
-			(xy 121.92 63.5) (xy 121.92 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b58711bf-2417-4d6b-bcd3-42ea4c981590")
+		(uuid "afa8ff48-9317-457e-880b-7b08a5c58dbb")
 	)
 	(wire
 		(pts
@@ -1970,26 +1583,6 @@
 			(type default)
 		)
 		(uuid "b6422e51-6a1a-4a42-9bf7-fde9ed4dd143")
-	)
-	(wire
-		(pts
-			(xy 54.61 33.02) (xy 59.69 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8bbf229-d4f0-4701-a53c-bdc42b51f2ba")
-	)
-	(wire
-		(pts
-			(xy 147.32 63.5) (xy 147.32 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be6622e0-3ab5-41f2-87dd-f348aa8ee559")
 	)
 	(wire
 		(pts
@@ -2023,163 +1616,33 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 48.26) (xy 137.16 48.26)
+			(xy 73.66 82.55) (xy 78.74 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cac3792c-07a6-4d9e-b3cb-306c062ab3bb")
+		(uuid "d2ba0ad2-a071-45fd-8a0d-d3c98d9fa9dc")
 	)
 	(wire
 		(pts
-			(xy 100.33 48.26) (xy 100.33 52.07)
+			(xy 106.68 35.56) (xy 109.22 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cf39b0f6-9134-4539-9284-7a398b5ad333")
+		(uuid "d74b10e6-f996-4c6f-82bb-ad2970ff94e3")
 	)
 	(wire
 		(pts
-			(xy 82.55 33.02) (xy 86.36 33.02)
+			(xy 119.38 87.63) (xy 119.38 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d1f66e43-a6be-4492-ac53-2e72d6d2e49f")
-	)
-	(wire
-		(pts
-			(xy 73.66 36.83) (xy 100.33 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d578cb4a-8af1-47e4-abe6-2d9fc25679ce")
-	)
-	(wire
-		(pts
-			(xy 107.95 63.5) (xy 111.76 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6af0861-ca05-463f-817c-6e874b992601")
-	)
-	(wire
-		(pts
-			(xy 54.61 48.26) (xy 59.69 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d75a74fe-666f-4fd9-83bc-011bac3405d9")
-	)
-	(wire
-		(pts
-			(xy 46.99 63.5) (xy 46.99 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9bd4664-979c-44bb-9fc9-0e7f0f29d509")
-	)
-	(wire
-		(pts
-			(xy 147.32 33.02) (xy 147.32 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9fa896d-bb3b-4935-b76e-5cf311d6a010")
-	)
-	(wire
-		(pts
-			(xy 46.99 36.83) (xy 31.75 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc9a773d-d524-49cf-889d-ca8017f28726")
-	)
-	(wire
-		(pts
-			(xy 96.52 48.26) (xy 96.52 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd80a68a-23ef-4bdc-9ab7-ad52e5fb2560")
-	)
-	(wire
-		(pts
-			(xy 73.66 36.83) (xy 46.99 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2b4ff7d-2a58-4528-a63a-82d530684f90")
-	)
-	(wire
-		(pts
-			(xy 107.95 48.26) (xy 111.76 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e34a9c98-9e6f-443b-a110-0815ff28035e")
-	)
-	(wire
-		(pts
-			(xy 127 85.09) (xy 100.33 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e34e818e-72b8-40b3-8cad-8215f7a74721")
-	)
-	(wire
-		(pts
-			(xy 31.75 52.07) (xy 46.99 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9425e83-e029-4a7a-9baf-8996f42472ab")
-	)
-	(wire
-		(pts
-			(xy 74.93 52.07) (xy 46.99 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed74c858-0fc2-46f0-bd54-492b8f916b87")
-	)
-	(wire
-		(pts
-			(xy 69.85 80.01) (xy 69.85 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0299b88-0b40-4d05-ae00-a4d91a6da040")
+		(uuid "dff735be-d999-4765-8e55-3b87de094a6b")
 	)
 	(wire
 		(pts
@@ -2193,13 +1656,33 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 63.5) (xy 74.93 67.31)
+			(xy 88.9 66.04) (xy 88.9 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fa89ef06-69b5-4791-8686-16b460c272ff")
+		(uuid "f74253f3-b765-4236-ae25-eafa6f175570")
+	)
+	(wire
+		(pts
+			(xy 134.62 82.55) (xy 139.7 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f801f799-6a7a-4fa4-af29-21f64a1917d8")
+	)
+	(wire
+		(pts
+			(xy 88.9 50.8) (xy 88.9 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f84425f2-0b06-4001-a839-0b6651b860fe")
 	)
 	(wire
 		(pts
@@ -2213,16 +1696,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 63.5) (xy 100.33 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe6181b5-a315-498e-931a-ca55780f42ef")
-	)
-	(wire
-		(pts
 			(xy 209.55 59.69) (xy 209.55 62.23)
 		)
 		(stroke
@@ -2230,16 +1703,6 @@
 			(type default)
 		)
 		(uuid "ff2be9f2-c69f-499a-a408-f0a2b45d141c")
-	)
-	(wire
-		(pts
-			(xy 134.62 33.02) (xy 137.16 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffc0182c-d54d-4649-8162-038242f7c73e")
 	)
 	(hierarchical_label "J1Y"
 		(shape passive)
@@ -2252,6 +1715,28 @@
 		)
 		(uuid "0b6c90a1-9cf8-4422-b482-9bc1251a6f28")
 	)
+	(hierarchical_label "ANGLED_L1"
+		(shape passive)
+		(at 41.91 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f9c98d4-4c7b-40b4-994b-e3cbed4794ef")
+	)
+	(hierarchical_label "SW_L2"
+		(shape passive)
+		(at 106.68 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "127ec969-03ef-49a3-ba53-770e8f40ed9c")
+	)
 	(hierarchical_label "J2X"
 		(shape passive)
 		(at 167.64 83.82 180)
@@ -2263,27 +1748,60 @@
 		)
 		(uuid "1e2886d7-49df-4188-a045-28d913f1feb7")
 	)
-	(hierarchical_label "W2"
-		(shape input)
-		(at 31.75 52.07 180)
+	(hierarchical_label "SW_D_L"
+		(shape passive)
+		(at 134.62 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "1ea47cf1-6a46-438e-ba1e-5bb59c59d3de")
+		(uuid "1ed00e9f-4bd0-4e97-955c-00d031ad42a3")
 	)
-	(hierarchical_label "W1"
-		(shape input)
-		(at 31.75 36.83 180)
+	(hierarchical_label "SW_D_UP"
+		(shape passive)
+		(at 104.14 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "2d989a04-0948-4969-9a9f-89fc5a70c2e4")
+		(uuid "1f8ddf53-24f2-4972-b820-2268dc341b5e")
+	)
+	(hierarchical_label "ANGLED_R1"
+		(shape passive)
+		(at 76.2 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2ca33b27-45cf-4554-acba-9cd77ccb6f78")
+	)
+	(hierarchical_label "SW_D_R"
+		(shape passive)
+		(at 39.37 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d858c01-d685-45a2-a47f-8344b4decad3")
+	)
+	(hierarchical_label "SW_R2"
+		(shape passive)
+		(at 137.16 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "44080b34-7f5a-48da-a27e-22cfc0ecd701")
 	)
 	(hierarchical_label "J2S"
 		(shape passive)
@@ -2296,17 +1814,6 @@
 		)
 		(uuid "45436fee-9fad-4549-b481-2e916e2b4d44")
 	)
-	(hierarchical_label "K1"
-		(shape input)
-		(at 69.85 90.17 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5db7350e-4247-441f-8f6d-173f60482eb5")
-	)
 	(hierarchical_label "J2Y"
 		(shape passive)
 		(at 246.38 83.82 0)
@@ -2317,17 +1824,6 @@
 			(justify left)
 		)
 		(uuid "62c9b115-bcb6-4605-9733-4adbb0574df9")
-	)
-	(hierarchical_label "W3"
-		(shape input)
-		(at 31.75 67.31 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6675c056-567e-4b56-b478-f994abf51de1")
 	)
 	(hierarchical_label "VCC"
 		(shape passive)
@@ -2340,6 +1836,28 @@
 		)
 		(uuid "6d65fd4c-ad20-4b73-b9f2-e4a8a142fcca")
 	)
+	(hierarchical_label "SW_SHARE"
+		(shape passive)
+		(at 135.89 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "77ea2911-0766-4582-aa5a-c7044deffdeb")
+	)
+	(hierarchical_label "SW_MENU"
+		(shape passive)
+		(at 105.41 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "87e3982c-0fa0-4922-b611-637c3af6e827")
+	)
 	(hierarchical_label "J1X"
 		(shape passive)
 		(at 167.64 46.99 180)
@@ -2351,49 +1869,82 @@
 		)
 		(uuid "8da3f109-40f2-4ad5-9281-56ef8f3201ee")
 	)
-	(hierarchical_label "K3"
-		(shape input)
-		(at 121.92 90.17 270)
+	(hierarchical_label "SW_A"
+		(shape passive)
+		(at 73.66 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "8f31582a-e7c8-4c94-aae1-1525869ace06")
+		(uuid "93b8d7bd-ccd9-4812-abf9-389ae8bbcfc6")
 	)
-	(hierarchical_label "K2"
-		(shape input)
-		(at 96.52 90.17 270)
+	(hierarchical_label "SW_D_D"
+		(shape passive)
+		(at 73.66 82.55 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "9f797dfa-248b-4e3f-863c-fac1f871345b")
+		(uuid "b3716757-bb78-4419-ba64-f010b1a07d12")
 	)
-	(hierarchical_label "K4"
-		(shape input)
-		(at 147.32 90.17 270)
+	(hierarchical_label "SW_X"
+		(shape passive)
+		(at 134.62 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "c922bdb8-9ff8-4bf2-a8cd-9c1b0eadc1cc")
+		(uuid "c81a8a0f-c727-473d-b726-86a648da044c")
 	)
-	(hierarchical_label "W4"
-		(shape input)
-		(at 31.75 85.09 180)
+	(hierarchical_label "SW_HOME"
+		(shape passive)
+		(at 40.64 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f20d66d3-5862-43fd-91ab-838e52fef338")
+		(uuid "cc1735f8-1f52-4a3f-b804-2bf2f0fd661d")
+	)
+	(hierarchical_label "SW_Y"
+		(shape passive)
+		(at 104.14 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e806165b-176e-4cf8-9ef8-022c332eb917")
+	)
+	(hierarchical_label "SW_VIEW"
+		(shape passive)
+		(at 74.93 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f35cdde6-388a-45e8-b345-473514c32bac")
+	)
+	(hierarchical_label "SW_B"
+		(shape passive)
+		(at 39.37 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fa8ab6ca-5689-484e-9a15-149ec2ec1d0b")
 	)
 	(hierarchical_label "J1S"
 		(shape passive)
@@ -2514,110 +2065,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 50.8 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "12827fe3-6614-4f5a-927c-409eee8c1ae7")
-		(property "Reference" "D5"
-			(at 50.8 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 50.8 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 50.8 52.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 50.8 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 50.8 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 50.8 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 50.8 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7c45a66d-959b-4d13-b9b3-77abb6918dc6")
-		)
-		(pin "1"
-			(uuid "6c61a6f3-89cf-4b2a-9419-4358fc3b4295")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 116.84 80.01 0)
+		(at 114.3 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2628,7 +2077,7 @@
 		(fields_autoplaced yes)
 		(uuid "1a233f7c-d67b-4012-8d7f-efd19dc5c857")
 		(property "Reference" "SW15"
-			(at 116.84 72.39 0)
+			(at 114.3 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2638,7 +2087,7 @@
 			)
 		)
 		(property "Value" "SW_D_UP"
-			(at 116.84 74.93 0)
+			(at 114.3 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2648,7 +2097,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 116.84 74.93 0)
+			(at 114.3 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2659,7 +2108,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 74.93 0)
+			(at 114.3 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2670,7 +2119,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 116.84 80.01 0)
+			(at 114.3 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2690,108 +2139,6 @@
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
 					(reference "SW15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 104.14 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1e610450-700f-4ddd-94f1-c95ef51d198c")
-		(property "Reference" "D11"
-			(at 104.14 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 104.14 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 104.14 67.945 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 104.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 104.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 104.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 104.14 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1eaf39eb-08f6-4d4c-830a-75790a4336f2")
-		)
-		(pin "1"
-			(uuid "969de737-ea5b-43c5-9129-b20c28c1dcb4")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -2877,7 +2224,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 142.24 63.5 0)
+		(at 144.78 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2888,7 +2235,7 @@
 		(fields_autoplaced yes)
 		(uuid "27496430-0201-4820-a543-5a0c78089e53")
 		(property "Reference" "SW12"
-			(at 142.24 55.88 0)
+			(at 144.78 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2898,7 +2245,7 @@
 			)
 		)
 		(property "Value" "SW_X"
-			(at 142.24 58.42 0)
+			(at 144.78 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2908,7 +2255,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 142.24 58.42 0)
+			(at 144.78 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2919,7 +2266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 58.42 0)
+			(at 144.78 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2930,7 +2277,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 142.24 63.5 0)
+			(at 144.78 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2957,7 +2304,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 64.77 33.02 0)
+		(at 50.8 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2968,7 +2315,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a2ceb8b-d63c-4ad5-9483-e406051de905")
 		(property "Reference" "SW1"
-			(at 64.77 25.4 0)
+			(at 50.8 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2978,7 +2325,7 @@
 			)
 		)
 		(property "Value" "ANGLED_L1"
-			(at 64.77 27.94 0)
+			(at 50.8 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2988,7 +2335,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx58-2LFS"
-			(at 64.77 27.94 0)
+			(at 50.8 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2999,7 +2346,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 27.94 0)
+			(at 50.8 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3010,7 +2357,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 64.77 33.02 0)
+			(at 50.8 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3037,7 +2384,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 64.77 48.26 0)
+		(at 50.8 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3048,7 +2395,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c2f6807-c59b-4708-bbe8-7c0cbe35e32b")
 		(property "Reference" "SW5"
-			(at 64.77 40.64 0)
+			(at 50.8 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3058,7 +2405,7 @@
 			)
 		)
 		(property "Value" "SW_HOME"
-			(at 64.77 43.18 0)
+			(at 50.8 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3068,7 +2415,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 64.77 43.18 0)
+			(at 50.8 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3079,7 +2426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 43.18 0)
+			(at 50.8 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3090,7 +2437,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 64.77 48.26 0)
+			(at 50.8 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +2464,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 64.77 80.01 0)
+		(at 50.8 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3128,7 +2475,7 @@
 		(fields_autoplaced yes)
 		(uuid "2fd374c1-9cc9-4f30-a5ef-4d5775ab8bd3")
 		(property "Reference" "SW13"
-			(at 64.77 72.39 0)
+			(at 50.8 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3138,7 +2485,7 @@
 			)
 		)
 		(property "Value" "SW_D_RIGT"
-			(at 64.77 74.93 0)
+			(at 50.8 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3148,7 +2495,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 64.77 74.93 0)
+			(at 50.8 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3159,7 +2506,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 74.93 0)
+			(at 50.8 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3170,7 +2517,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 64.77 80.01 0)
+			(at 50.8 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3196,8 +2543,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 130.81 48.26 0)
+		(lib_id "power:GND")
+		(at 88.9 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3206,29 +2553,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "325ad12a-b120-4f5e-bc08-a5ef6f22598b")
-		(property "Reference" "D8"
-			(at 130.81 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 130.81 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 130.81 52.705 0)
+		(uuid "30f76786-ca27-4674-a0cd-fdaa1bdf6901")
+		(property "Reference" "#PWR012"
+			(at 88.9 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3238,9 +2565,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 130.81 48.26 0)
-			(hide yes)
+		(property "Value" "GND"
+			(at 88.9 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3249,88 +2575,8 @@
 				)
 			)
 		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 130.81 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 130.81 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 130.81 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "54f7bc68-3406-4a1b-95a0-93c09ec21116")
-		)
-		(pin "1"
-			(uuid "63b37e1b-5402-44ab-9b1b-a690992284cd")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 91.44 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "35db4a62-c61e-4528-b3e3-9e387a2792db")
-		(property "Reference" "SW6"
-			(at 91.44 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_VIEW"
-			(at 91.44 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 91.44 43.18 0)
+		(property "Footprint" ""
+			(at 88.9 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3341,7 +2587,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 43.18 0)
+			(at 88.9 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5fa5af12-04df-4c5a-9f5b-6a34c09f1f1f")
+		)
+		(instances
+			(project "gamepad"
+				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 83.82 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "35db4a62-c61e-4528-b3e3-9e387a2792db")
+		(property "Reference" "SW6"
+			(at 83.82 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_VIEW"
+			(at 83.82 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
+			(at 83.82 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3352,7 +2675,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 91.44 48.26 0)
+			(at 83.82 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3372,108 +2695,6 @@
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
 					(reference "SW6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 50.8 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "366eae12-fabd-4ee0-98ab-38d1cba50a06")
-		(property "Reference" "D9"
-			(at 50.8 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 50.8 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 50.8 67.945 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 50.8 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 50.8 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 50.8 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 50.8 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "287ab8ec-f325-4b4c-a56f-9667cc31462d")
-		)
-		(pin "1"
-			(uuid "89a2fd6e-2d0d-4f9f-b290-9e3436a425d1")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -3559,7 +2780,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 64.77 63.5 0)
+		(at 50.8 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3570,7 +2791,7 @@
 		(fields_autoplaced yes)
 		(uuid "472e5763-b669-4317-9ce9-b1b0d595a644")
 		(property "Reference" "SW9"
-			(at 64.77 55.88 0)
+			(at 50.8 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3580,7 +2801,7 @@
 			)
 		)
 		(property "Value" "SW_B"
-			(at 64.77 58.42 0)
+			(at 50.8 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3590,7 +2811,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 64.77 58.42 0)
+			(at 50.8 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3601,7 +2822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 58.42 0)
+			(at 50.8 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3612,7 +2833,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 64.77 63.5 0)
+			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3632,108 +2853,6 @@
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
 					(reference "SW9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 130.81 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "491c9f75-deee-473e-8efd-d566e9c288fe")
-		(property "Reference" "D16"
-			(at 130.81 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 130.81 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 130.81 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 130.81 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 130.81 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 130.81 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 130.81 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "22974de3-0771-4475-b28e-ca2cae381f68")
-		)
-		(pin "1"
-			(uuid "20a27a92-fc8e-4fd8-93c8-3d139098f636")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -3818,110 +2937,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 130.81 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4c9cfa95-ba5f-4b97-b807-cb66e27f0ff1")
-		(property "Reference" "D12"
-			(at 130.81 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 130.81 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 130.81 67.945 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 130.81 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 130.81 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 130.81 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 130.81 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "be700d99-4b47-488c-87e0-825fc71a12ff")
-		)
-		(pin "1"
-			(uuid "2bc41b2d-87a7-499a-9210-9a9d701fa7e8")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 91.44 80.01 0)
+		(at 83.82 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3932,7 +2949,7 @@
 		(fields_autoplaced yes)
 		(uuid "609cfe83-8403-48ed-b820-d4333ff8d04e")
 		(property "Reference" "SW14"
-			(at 91.44 72.39 0)
+			(at 83.82 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3942,7 +2959,7 @@
 			)
 		)
 		(property "Value" "SW_D_DOWN"
-			(at 91.44 74.93 0)
+			(at 83.82 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3952,7 +2969,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 91.44 74.93 0)
+			(at 83.82 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3963,7 +2980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 74.93 0)
+			(at 83.82 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3974,7 +2991,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 91.44 80.01 0)
+			(at 83.82 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4001,7 +3018,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 91.44 33.02 0)
+		(at 83.82 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4012,7 +3029,7 @@
 		(fields_autoplaced yes)
 		(uuid "616b3668-0588-42f0-9e44-b796e87f56ac")
 		(property "Reference" "SW2"
-			(at 91.44 25.4 0)
+			(at 83.82 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4022,7 +3039,7 @@
 			)
 		)
 		(property "Value" "ANGLED_R1"
-			(at 91.44 27.94 0)
+			(at 83.82 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4032,7 +3049,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx58-2LFS"
-			(at 91.44 27.94 0)
+			(at 83.82 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4043,7 +3060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 27.94 0)
+			(at 83.82 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4054,7 +3071,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 91.44 33.02 0)
+			(at 83.82 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4081,7 +3098,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 116.84 33.02 0)
+		(at 114.3 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4092,7 +3109,7 @@
 		(fields_autoplaced yes)
 		(uuid "6373f20f-2a29-4ffd-bda1-4c58d9c80879")
 		(property "Reference" "SW3"
-			(at 116.84 25.4 0)
+			(at 114.3 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4102,7 +3119,7 @@
 			)
 		)
 		(property "Value" "SW_L2"
-			(at 116.84 27.94 0)
+			(at 114.3 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4112,7 +3129,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 116.84 27.94 0)
+			(at 114.3 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,7 +3140,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 27.94 0)
+			(at 114.3 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4134,7 +3151,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 116.84 33.02 0)
+			(at 114.3 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4161,7 +3178,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 116.84 48.26 0)
+		(at 114.3 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4172,7 +3189,7 @@
 		(fields_autoplaced yes)
 		(uuid "694ea63b-bb3a-4d2c-bb3d-05acedd25a08")
 		(property "Reference" "SW7"
-			(at 116.84 40.64 0)
+			(at 114.3 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4182,7 +3199,7 @@
 			)
 		)
 		(property "Value" "SW_MENU"
-			(at 116.84 43.18 0)
+			(at 114.3 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4192,7 +3209,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 116.84 43.18 0)
+			(at 114.3 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4203,7 +3220,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 43.18 0)
+			(at 114.3 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4214,7 +3231,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 116.84 48.26 0)
+			(at 114.3 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4234,414 +3251,6 @@
 			(project "gamepad"
 				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
 					(reference "SW7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 104.14 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6a72568c-9f41-4680-8cea-296454480f00")
-		(property "Reference" "D15"
-			(at 104.14 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 104.14 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 104.14 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 104.14 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 104.14 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 104.14 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 104.14 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "af0e0eb6-149b-4fcf-9932-f5047669584a")
-		)
-		(pin "1"
-			(uuid "93d4600d-167e-4b0c-809b-23c0f7e4823a")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 78.74 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6bff467c-b5c5-4e0a-ab9e-ae351c875bd1")
-		(property "Reference" "D10"
-			(at 78.74 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 78.74 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 78.74 67.945 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 78.74 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 78.74 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 78.74 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 78.74 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "21fb368b-a712-4f5c-8411-afb44badcdde")
-		)
-		(pin "1"
-			(uuid "dea442cb-f60d-4750-9cec-269d4109a22f")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 50.8 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6fd67c7e-954e-4163-97f9-c6af1f1679b0")
-		(property "Reference" "D13"
-			(at 50.8 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 50.8 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 50.8 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 50.8 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 50.8 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 50.8 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 50.8 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e3c4847e-6e75-4701-8bc9-1aae922410f0")
-		)
-		(pin "1"
-			(uuid "e3032b19-88e1-4ae5-babc-ea4369c152dd")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 78.74 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7246bc19-3d71-4188-89f4-46f80c9397db")
-		(property "Reference" "D6"
-			(at 78.74 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 78.74 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 78.74 52.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 78.74 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 78.74 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 78.74 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 78.74 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c51ad046-0c55-41b5-a1d1-eb13ef4ae74c")
-		)
-		(pin "1"
-			(uuid "e44ec73a-a404-48ab-b1f4-d378f66c8203")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -4730,518 +3339,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 104.14 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "814071fe-a274-4e38-980f-ae1fc39d37a3")
-		(property "Reference" "D3"
-			(at 104.14 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 104.14 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 104.14 37.465 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 104.14 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 104.14 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 104.14 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 104.14 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2f93accb-dfe2-4d13-8fe3-4154ad735ce5")
-		)
-		(pin "1"
-			(uuid "711c245b-f0a3-4606-9612-7ea197fdf0d4")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 130.81 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "86ae12f0-29f5-4a97-a80c-de8d10d44e2c")
-		(property "Reference" "D4"
-			(at 130.81 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 130.81 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 130.81 37.465 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 130.81 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 130.81 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 130.81 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 130.81 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d5d4a6fb-8541-4806-af20-db83389492d2")
-		)
-		(pin "1"
-			(uuid "8925bebf-6bec-47d8-b805-c1eb143fc649")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 104.14 48.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a4505a7d-fd23-414c-88f8-8e4593312922")
-		(property "Reference" "D7"
-			(at 104.14 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 104.14 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 104.14 52.705 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 104.14 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 104.14 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 104.14 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 104.14 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c400184c-11ff-4025-9c21-7cecc9153636")
-		)
-		(pin "1"
-			(uuid "18a790f4-6297-4b5a-977f-f9712c37bed4")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 50.8 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a49d36fa-cf6f-41c9-a431-744c3f0966b5")
-		(property "Reference" "D1"
-			(at 50.8 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 50.8 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 50.8 37.465 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 50.8 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 50.8 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 50.8 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 50.8 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f550c450-7a07-46e5-9497-dd1f88f59e30")
-		)
-		(pin "1"
-			(uuid "db3ff502-d72e-4a0c-9a90-3d30c2d5f711")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 78.74 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a70e0f0a-3f97-48fb-9e33-ab780c370685")
-		(property "Reference" "D2"
-			(at 78.74 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 78.74 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 78.74 37.465 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 78.74 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 78.74 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 78.74 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 78.74 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a5ede11f-c79b-4ae5-92a1-031b7270d6bb")
-		)
-		(pin "1"
-			(uuid "cac92090-1c15-4d5e-ac63-504dcd75225e")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 142.24 48.26 0)
+		(at 144.78 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5252,7 +3351,7 @@
 		(fields_autoplaced yes)
 		(uuid "b91d4aeb-ea7a-4636-ba37-5de6aa43b35a")
 		(property "Reference" "SW8"
-			(at 142.24 40.64 0)
+			(at 144.78 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5262,7 +3361,7 @@
 			)
 		)
 		(property "Value" "SW_SHARE"
-			(at 142.24 43.18 0)
+			(at 144.78 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5272,7 +3371,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 142.24 43.18 0)
+			(at 144.78 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5283,7 +3382,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 43.18 0)
+			(at 144.78 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5294,7 +3393,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 142.24 48.26 0)
+			(at 144.78 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5402,110 +3501,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 78.74 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf1e41e5-1f6a-4fe5-8f21-c644e4d27198")
-		(property "Reference" "D14"
-			(at 78.74 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 78.74 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 78.74 84.455 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 78.74 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 78.74 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 78.74 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 78.74 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "81a1b1ec-a71b-493e-b466-7bd75c6e07b1")
-		)
-		(pin "1"
-			(uuid "da59ac0a-7764-4d9c-b685-aed396ea217b")
-		)
-		(instances
-			(project "gamepad"
-				(path "/60555ac5-c67b-423d-a184-fda0879f912d/4cb8d554-a8b2-4982-8332-90b5137bb694"
-					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 142.24 80.01 0)
+		(at 144.78 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5516,7 +3513,7 @@
 		(fields_autoplaced yes)
 		(uuid "cef423af-daa3-4b8e-89ee-5305012a819f")
 		(property "Reference" "SW16"
-			(at 142.24 72.39 0)
+			(at 144.78 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5526,7 +3523,7 @@
 			)
 		)
 		(property "Value" "SW_D_LEFT"
-			(at 142.24 74.93 0)
+			(at 144.78 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5536,7 +3533,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 142.24 74.93 0)
+			(at 144.78 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5547,7 +3544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 74.93 0)
+			(at 144.78 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5558,7 +3555,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 142.24 80.01 0)
+			(at 144.78 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5585,7 +3582,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 91.44 63.5 0)
+		(at 83.82 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5596,7 +3593,7 @@
 		(fields_autoplaced yes)
 		(uuid "d182b6b6-baac-48c9-b68b-b2b5b579e957")
 		(property "Reference" "SW10"
-			(at 91.44 55.88 0)
+			(at 83.82 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5606,7 +3603,7 @@
 			)
 		)
 		(property "Value" "SW_A"
-			(at 91.44 58.42 0)
+			(at 83.82 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5616,7 +3613,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 91.44 58.42 0)
+			(at 83.82 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5627,7 +3624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 58.42 0)
+			(at 83.82 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5638,7 +3635,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 91.44 63.5 0)
+			(at 83.82 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6092,7 +4089,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 142.24 33.02 0)
+		(at 144.78 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6103,7 +4100,7 @@
 		(fields_autoplaced yes)
 		(uuid "f364668f-fe98-4e29-8481-570ea8decbb8")
 		(property "Reference" "SW4"
-			(at 142.24 25.4 0)
+			(at 144.78 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6113,7 +4110,7 @@
 			)
 		)
 		(property "Value" "SW_R2"
-			(at 142.24 27.94 0)
+			(at 144.78 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6123,7 +4120,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 142.24 27.94 0)
+			(at 144.78 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6134,7 +4131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 27.94 0)
+			(at 144.78 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6145,7 +4142,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 142.24 33.02 0)
+			(at 144.78 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6172,7 +4169,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 116.84 63.5 0)
+		(at 114.3 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6183,7 +4180,7 @@
 		(fields_autoplaced yes)
 		(uuid "f7f3db15-9468-4368-a2ef-f3e7c0519e51")
 		(property "Reference" "SW11"
-			(at 116.84 55.88 0)
+			(at 114.3 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6193,7 +4190,7 @@
 			)
 		)
 		(property "Value" "SW_Y"
-			(at 116.84 58.42 0)
+			(at 114.3 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6203,7 +4200,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_Omron_B3FS-101xP"
-			(at 116.84 58.42 0)
+			(at 114.3 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6214,7 +4211,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 58.42 0)
+			(at 114.3 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6225,7 +4222,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 116.84 63.5 0)
+			(at 114.3 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
