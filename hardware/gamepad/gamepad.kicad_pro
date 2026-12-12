@@ -76,7 +76,64 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|108000000|108250000|F.Cu|4|985f6cbd-deb8-4da9-a6e3-de915d89db19|d681ac7b-62e7-4fbf-8ee6-dbd01d021f1e",
+          ""
+        ],
+        [
+          "unconnected_items|108000000|121750000|F.Cu|4|20715721-abd2-4a8b-8d6b-6660e455e192|cd1bbe52-89a8-4593-9d59-6fb740e38d47",
+          ""
+        ],
+        [
+          "unconnected_items|115250000|111000000|F.Cu|4|4d0b9eb6-2693-47b5-aff4-34936d9983f4|08553e78-d0d4-4dfd-8135-21722704ab6c",
+          ""
+        ],
+        [
+          "unconnected_items|116500000|93250000|F.Cu|4|52780d7e-80f1-4f27-b0f7-e23ea2ac7de5|a1ae7674-dcc2-4166-b547-5e433aa1ea6d",
+          ""
+        ],
+        [
+          "unconnected_items|123700000|85700000|F.Cu|4|4b1fe73a-ce99-4346-8cee-8831a61d2080|931dc2e2-24a2-494a-ac5e-bb6725e8238f",
+          ""
+        ],
+        [
+          "unconnected_items|127000000|103250000|F.Cu|4|df80c5c9-4ead-4976-8e29-ba76f54c310f|c2fe5258-c830-4f90-b09e-cd644f5cc458",
+          ""
+        ],
+        [
+          "unconnected_items|137500000|93250000|F.Cu|4|9fff8e8a-db08-4da7-98cd-78f92b5723bb|4e06ca04-b2d3-4e3c-8ccc-7f1df30c00bd",
+          ""
+        ],
+        [
+          "unconnected_items|143750000|93000000|F.Cu|4|0fe417b1-a949-487e-842c-198107c11152|9752bcfb-7e90-4d70-9d5f-3d107d690a2c",
+          ""
+        ],
+        [
+          "unconnected_items|160500000|80750000|F.Cu|4|86958b42-5e85-4838-9c32-3cacee3bba81|ec600465-f040-40ef-ba06-5cdd84d1c45c",
+          ""
+        ],
+        [
+          "unconnected_items|160500000|97250000|F.Cu|4|5e0b7447-2c02-4475-8b9a-72f2bd5842d3|7c534cae-22e0-43b0-aa45-636d265665f8",
+          ""
+        ],
+        [
+          "unconnected_items|165081359|81208609|F.Cu|4|beaf54d3-9fe6-4771-a218-928edb46fbc4|295cb46a-defd-4bae-b4a8-cab8541e5df4",
+          ""
+        ],
+        [
+          "unconnected_items|169250000|93000000|F.Cu|4|4d3d55f3-8d21-4405-b041-3fc81fb7bc79|f280f7bf-0c2a-4547-a127-5aab22027a1d",
+          ""
+        ],
+        [
+          "unconnected_items|88646046|79138057|F.Cu|4|752e287d-07c1-472a-b0c8-fc3fd94143bf|61d07a0c-8a6a-4792-aa04-c143b21d4f0d",
+          ""
+        ],
+        [
+          "unconnected_items|92750000|119000000|F.Cu|4|72c3963d-6b1d-489f-abbd-da9e5516d23a|fdfada85-f48d-422d-bc75-670898cd4e3b",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -684,7 +741,7 @@
         "uuid": "60555ac5-c67b-423d-a184-fda0879f912d"
       }
     ],
-    "used_designators": "#PWR1-8,#PWR10-14,C1-6,C10,C12-19,D1-18,J1,JOYSTICK1-2,Q1,Q3,R1,R5-6,R9-14,SW1-16,U1-3",
+    "used_designators": "#PWR1-8,#PWR10-16,C1-6,C10,C12-19,D1-18,J1,JOYSTICK1-2,Q1,Q3,R1,R5-6,R9-14,SW1-18,TEST_GND1,TEST_OUT1,TP1-2,U1-3",
     "variants": []
   },
   "sheets": [
