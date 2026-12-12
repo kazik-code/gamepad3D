@@ -1,0 +1,222 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "19-237_R6GHBHC-A01_2T" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "D" (id 0) (at -1.27 12.7 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "19-237_R6GHBHC-A01_2T" (id 1) (at -1.27 -12.7 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "19-237_R6GHBHC-A01_2T:LED_19-237_R6GHBHC-A01_2T" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheet/19-237%2CR6GHBHC-A01%2C2T.pdf" (id 3) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheet/19-237%2CR6GHBHC-A01%2C2T.pdf" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "DESCRIPTION" "Red, Green, Blue (RGB) 624nm Red, 525nm Green, 470nm Blue LED Indication - Discrete 2V Red, 3.3V Green, 3.3V Blue 2-SMD, No Lead" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "Everlight Electronics" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MAXIMUM_PACKAGE_HEIGHT" "0.45mm" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MPN" "19-237/R6GHBHC-A01/2T" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PARTREV" "3" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "0606 Everlight" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SOURCE_URL" "https://www.snapeda.com/parts/19-237/R6GHBHC-A01/2T/Everlight/view-part/" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "STANDARD" "Manufacturer Recommendations" (id 12) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "19-237_R6GHBHC-A01_2T_0_0"
+      (polyline
+        (pts (xy 0.0 9.144) (xy 0.0 7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 7.62) (xy 0.0 6.096)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 6.096) (xy 2.54 7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 7.62) (xy 0.0 9.144)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 9.144) (xy 2.54 6.096)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 1.524) (xy 0.0 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 0.0) (xy 0.0 -1.524)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 -1.524) (xy 2.54 0.0)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 0.0) (xy 0.0 1.524)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 1.524) (xy 2.54 -1.524)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 -6.096) (xy 0.0 -7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 -7.62) (xy 0.0 -9.144)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 -9.144) (xy 2.54 -7.62)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 -7.62) (xy 0.0 -6.096)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 2.54 -6.096) (xy 2.54 -9.144)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 0.0 7.62) (xy -2.54 7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -2.54 7.62) (xy -2.54 0.0)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -2.54 0.0) (xy -2.54 -7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -2.54 -7.62) (xy 0.0 -7.62)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.0 0.0) (xy -2.54 0.0)) (stroke (width 0.1524))
+      )
+      (circle (center -2.54 0.0) (radius 0.2032)
+        (stroke (width 0.4064)) (fill (type none))
+      )
+      (text "RED" (at 3.81 6.35 0)
+        (effects (font (size 1.016 1.016)) (justify bottom left))
+      )
+      (text "GREEN" (at 3.81 -1.27 0)
+        (effects (font (size 1.016 1.016)) (justify bottom left))
+      )
+      (text "BLUE" (at 3.81 -8.89 0)
+        (effects (font (size 1.016 1.016)) (justify bottom left))
+      )
+      (polyline
+        (pts (xy 1.27 -4.572) (xy 0.381 -5.588)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts
+          (xy 1.016 -4.318)
+          (xy 1.524 -4.826)
+          (xy 1.905 -3.81)
+          (xy 1.016 -4.318)
+        )
+        (stroke (width 0.1524)) (fill (type outline))
+      )
+      (polyline
+        (pts (xy 2.159 -5.207) (xy 1.27 -6.223)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts
+          (xy 1.905 -4.953)
+          (xy 2.413 -5.461)
+          (xy 2.794 -4.445)
+          (xy 1.905 -4.953)
+        )
+        (stroke (width 0.1524)) (fill (type outline))
+      )
+      (polyline
+        (pts (xy 1.27 3.048) (xy 0.381 2.032)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts
+          (xy 1.016 3.302)
+          (xy 1.524 2.794)
+          (xy 1.905 3.81)
+          (xy 1.016 3.302)
+        )
+        (stroke (width 0.1524)) (fill (type outline))
+      )
+      (polyline
+        (pts (xy 2.159 2.413) (xy 1.27 1.397)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts
+          (xy 1.905 2.667)
+          (xy 2.413 2.159)
+          (xy 2.794 3.175)
+          (xy 1.905 2.667)
+        )
+        (stroke (width 0.1524)) (fill (type outline))
+      )
+      (polyline
+        (pts (xy 1.27 10.668) (xy 0.381 9.652)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts
+          (xy 1.016 10.922)
+          (xy 1.524 10.414)
+          (xy 1.905 11.43)
+          (xy 1.016 10.922)
+        )
+        (stroke (width 0.1524)) (fill (type outline))
+      )
+      (polyline
+        (pts (xy 2.159 10.033) (xy 1.27 9.017)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts
+          (xy 1.905 10.287)
+          (xy 2.413 9.779)
+          (xy 2.794 10.795)
+          (xy 1.905 10.287)
+        )
+        (stroke (width 0.1524)) (fill (type outline))
+      )
+      (pin passive line (at 7.62 7.62 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at -7.62 0.0 0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "4"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 0.0 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 7.62 -7.62 180.0) (length 5.08)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

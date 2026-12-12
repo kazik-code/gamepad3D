@@ -1,0 +1,39 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "1360264/2/2.50/2/4/1"
+.Creator "SamacSys ECAD Model SRP4020FA-2R2M"
+.Number "SRP4020FA-2R2M"
+	..Name "SRP4020FA-2R2M"
+		...Default
+	..Label "SRP4020FA-2R2M"
+		...Default
+	..Desc "Fixed Inductors 2.2uH 20% 8A"
+	..RefPrefix "L"
+	..TopCell "SRP4020FA2R2M"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Bourns",	"Text"
+	..Prop "Manufacturer_Part_Number",	"SRP4020FA-2R2M",	"Text"
+	..Prop "Mouser Part Number",	"652-SRP4020FA-2R2M",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Bourns/SRP4020FA-2R2M?qs=MLItCLRbWswKB3debRJXpA%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"SRP4020FA-2R2M",	"Text"
+	..Prop "Arrow Price/Stock",	"https://www.arrow.com/en/products/srp4020fa-2r2m/bourns.html?utm_currency=USD&region=nac",	"Text"
+	..Prop "Description",	"Fixed Inductors 2.2uH 20% 8A",	"Text"
+	..Prop "Datasheet Link",	"https://www.bourns.com/docs/Product-Datasheets/SRP4020FA.pdf",	"Text"
+	..Prop "Height",	"2.1",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+	..Symbol	"SamacSys:SRP4020FA-2R2M"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"1"
+			....PinName	"2"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"

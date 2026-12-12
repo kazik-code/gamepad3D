@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'SRP4020FA_2R2M'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Bourns", "SRP4020FA-2R2M" (!) = "", "SRP4020FA2R2M", "Other", "652-SRP4020FA-2R2M", "https://www.mouser.co.uk/ProductDetail/Bourns/SRP4020FA-2R2M?qs=MLItCLRbWswKB3debRJXpA%3D%3D", "SRP4020FA-2R2M", "https://www.arrow.com/en/products/srp4020fa-2r2m/bourns.html?utm_currency=USD&region=nac", "Fixed Inductors 2.2uH 20% 8A", "https://www.bourns.com/docs/Product-Datasheets/SRP4020FA.pdf", "2.1 mm"
+END_PART
+
+END.

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SRP4020FA-2R2M
+D Fixed Inductors 2.2uH 20% 8A
+K
+F https://www.bourns.com/docs/Product-Datasheets/SRP4020FA.pdf
+$ENDCMP
+#
+#End Doc Library
