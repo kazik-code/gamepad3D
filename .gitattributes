@@ -1,0 +1,2 @@
+# Exclude KiCad/CAD/vendor hardware files from GitHub Linguist language statistics
+hardware/** linguist-vendored
