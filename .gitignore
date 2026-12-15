@@ -47,3 +47,8 @@ _autosave-*
 *.swp
 *.swo
 *~
+
+# =========================
+# Local Notes / Course
+# =========================
+docs/dump/

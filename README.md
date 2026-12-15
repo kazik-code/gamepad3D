@@ -6,6 +6,21 @@ A fully custom wireless gamepad built from scratch on an **ESP32-S3**:
 - **100% 3D printed** enclosure and mechanical parts (`hardware/mcad/`)
 - **Custom C++ firmware** (`firmware/`) — *In Progress*
 
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <img src="hardware/mcad/images/front_view.png" alt="Front view" width="320"><br>
+      <em>Front view</em>
+    </td>
+    <td align="center">
+      <img src="hardware/mcad/images/back_view.png" alt="Back view" width="320"><br>
+      <em>Back view</em>
+    </td>
+  </tr>
+</table>
+</div>
+
 ---
 
 ## Project Status
