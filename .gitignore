@@ -54,3 +54,4 @@ _autosave-*
 docs/dump/
 
 docs/report_etap3/
+**/sdkconfig
