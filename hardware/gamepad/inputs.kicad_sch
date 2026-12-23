@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "c02525b1-a8b3-4a5b-97d8-f4e096343787")
 	(paper "A4")
+	(title_block
+		(title "Custom Gamepad Schematic — Inputs")
+		(company "Jakub Wąsowicz, Jakub Nowik")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers

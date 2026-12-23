@@ -1,0 +1,21 @@
+(kicad_wks (version 20231118) (generator "pl_editor")
+  (setup (textsize 1.5 1.5) (linewidth 0.15) (textlinewidth 0.15)
+    (left_margin 10) (right_margin 10) (top_margin 10) (bottom_margin 10)
+  )
+
+  # Clean outer page border (no grid numbers/letters clutter)
+  (rect (name "") (start 0 0 ltcorner) (end 0 0 rbcorner) (linewidth 0.2))
+
+  # Compact minimalist title block (bottom-right: 105 x 16 mm)
+  (rect (name "") (start 105 16 rbcorner) (end 0 0 rbcorner) (linewidth 0.2))
+  (line (name "") (start 105 7 rbcorner) (end 0 7 rbcorner) (linewidth 0.15))
+
+  # Title (%T from sheet title_block)
+  (tbtext "%T" (name "") (pos 102 11.5 rbcorner)
+    (font (size 2.5 2.5) bold) (justify left)
+  )
+  # Authors (%Y = Company field from sheet title_block)
+  (tbtext "Autorzy: %Y" (name "") (pos 102 3.5 rbcorner)
+    (font (size 1.7 1.7)) (justify left)
+  )
+)

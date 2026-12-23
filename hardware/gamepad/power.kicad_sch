@@ -4,6 +4,10 @@
 	(generator_version "10.0")
 	(uuid "f2c9f353-5eba-4aaf-ac8b-a0fb19a8634f")
 	(paper "A4")
+	(title_block
+		(title "Custom Gamepad Schematic — Power")
+		(company "Jakub Wąsowicz, Jakub Nowik")
+	)
 	(lib_symbols
 		(symbol "Battery_Management:MCP73831-2-OT"
 			(exclude_from_sim no)
